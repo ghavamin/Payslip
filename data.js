@@ -63,5 +63,10 @@ const EMPLOYEES = {
   "263": { employeeName: "هانیه برهان راد", password: "0022544631" },
   "265": { employeeName: "عالیه بابایی", password: "1212121212" },
   "266": { employeeName: "عالیه بابایی", password: "4610440377" },
-  "300": { employeeName: "فاطمه رضایی", password: "0021021562" }
+  "300": { employeeName: "فاطمه رضایی", password: "0021021562" },
+  "301": { employeeName: "ماکان براری", password: "2710219387" },
+  "302": { employeeName: "سپیده مولانا", password: "0012617407" },
+  "303": { employeeName: "یعقوب دوستی ", password: "5909928694" },
+
+  
 };
