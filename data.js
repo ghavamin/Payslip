@@ -11,7 +11,7 @@ const EMPLOYEES = {
   "62": { employeeName: "پرنیا راحتی", password: "0110739639" },
   "63": { employeeName: "محمد امین کرمی", password: "0012212857" },
   "64": { employeeName: "یاسمین نعمتی", password: "0011763027" },
-  "65": { employeeName: "فیروزه آزاد", password: "65" },
+  "65": { employeeName: "فیروزه آزاد", password: "0022644210" },
   "100": { employeeName: "مهرزاد شاه رضایی", password: "2218558106" },
   "103": { employeeName: "نیما عارف", password: "103" },
   "106": { employeeName: "سید جعفر رسول مطهری", password: "0062352644" },
